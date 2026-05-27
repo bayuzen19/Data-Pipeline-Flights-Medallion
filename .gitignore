@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+
+# Environment files
+.env
+
+# Local data and logs
+data/
+logs/
+
+# Python cache files
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# User-specific archive directory
+archieve/
